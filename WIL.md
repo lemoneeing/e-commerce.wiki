@@ -1,6 +1,9 @@
 ## [0주 차](https://wonderfultruffle.tistory.com/87)
 ## [2주 차](https://wonderfultruffle.tistory.com/88)
 ## 3주 차
+<details>
+<summary> 접기/펼치기 </summary>
+
 ### Keep
 1일 1commit 을 목표로 하기. 이번 주는 문서 작성 위주라 비교적 쉬웠지만 이제부터는 Code 작성이 주일테니 각오 할 것.
 ### Problem
@@ -13,3 +16,4 @@
 ### Try
 DB 공부에 시간을 투자해야 한다. <br/>
 발제 내용이 너무 어려웠기에 DB 기초 공부 후 발제 녹화본으로 복습하는 계획을 세워야겠다. <br/>
+</details>
