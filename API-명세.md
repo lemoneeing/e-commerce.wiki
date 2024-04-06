@@ -27,13 +27,22 @@ Body
 
 # 📗 상품 주문
 ## Request
-@Patch<br/>
-/order/
+@Post<br/>
+/order/<br/><br/>
 Body
 ```
 {
     "user": 1,
-    "amount": 1000
+    "orderItems": [
+        {
+            "id": 1,
+            "count": 1,
+        },
+        {
+            "id": 2,
+            "count": 10,
+        }
+    ],
 }
 ```
 <br /><br />
