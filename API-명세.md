@@ -1,13 +1,13 @@
-# 📗 Money 조회
+# 📗 잔액 조회
 ## Request
 @Get<br/>
-/money?user=userId
+/wallet/balance?user=userId
 <br /><br />
 
 # 📗 Money 충전
 ## Request
 @Patch<br/>
-/money/charge/<br /><br />
+/wallet/charge/<br /><br />
 Body
 ```
 {
