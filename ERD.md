@@ -16,11 +16,11 @@
 ![image](https://github.com/lemoneeing/e-commerce/assets/138500282/3d0b2f2e-0ac0-4232-b94c-c9ca5dcea7d4)
 
 ## OrderItem
-하나의 주문서에 포함된 상품 Table. Order Table 과 논리적으로 1:N 의 관계를 갖는다. </br>
+하나의 주문서에 포함된 상품 Table. Order 와 논리적으로 1:N 의 관계를 갖는다. </br>
 
 ![image](https://github.com/lemoneeing/e-commerce/assets/138500282/2763c02e-c622-4c93-a284-7f2fd6851612)
 
 ## Payment
-결제서 Table. 사용자 Money 로 결제가 완료될 때 결제서가 생성된다.</br>
+결제서 Table. 사용자 Money 로 결제가 완료될 때 결제서가 생성된다. Order 와 논리적으로 1:1 의 관계를 갖는다. </br>
 
 ![image](https://github.com/lemoneeing/e-commerce/assets/138500282/ebbac1b2-c168-4643-8340-ab371ac1e104)
