@@ -56,7 +56,7 @@ Body
 ```
 <br /><br />
 
-# 📗 주문 결제(기본 상세 조회)
+# 📗 주문 결제
 ## Request
 @Post<br/>
 /pay/{orderId}<br/><br/>
