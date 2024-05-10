@@ -34,12 +34,14 @@ Body
     "user": 1,
     "orderItems": [
         {
-            "id": 1,
+            "itemId": 1,
+            "price": 1000,
             "count": 1,
         },
         {
-            "id": 2,
-            "count": 10,
+            "itemId": 2,
+            "price": 2000,
+            "count": 2,
         },
         ...
     ]
