@@ -8,7 +8,7 @@
 ![image](https://github.com/lemoneeing/e-commerce/assets/138500282/fc44772b-1ffe-46aa-8112-76b7db974088)
 <br /><br /><br />
 # 📁 주문
-![image](https://github.com/lemoneeing/e-commerce/assets/138500282/cc289fde-6e8a-4391-9439-c17f691a8a43)
+![image](https://github.com/lemoneeing/e-commerce/assets/138500282/88470530-f3bc-4e82-a2dc-79ab56d36f85)
 <br /><br /><br />
 # 📁 결제
 ![image](https://github.com/lemoneeing/e-commerce/assets/138500282/f8876fd0-4e85-4fd6-a002-053d0cb64355)
