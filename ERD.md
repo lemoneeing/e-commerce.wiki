@@ -1,4 +1,4 @@
-![image](https://github.com/lemoneeing/e-commerce/assets/138500282/344223e7-33ea-4724-8eec-e71d3ef71fc5)
+![image](https://github.com/lemoneeing/e-commerce/assets/138500282/d4439caf-2b40-4c01-9a06-b68a873ed6bb)
 
 
 ## Wallet
