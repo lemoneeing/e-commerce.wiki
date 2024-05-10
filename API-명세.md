@@ -1,8 +1,7 @@
 # 📗 잔액 조회
 ## Request
 @Get<br/>
-/wallet/balance?user=userId
-<br /><br />
+/wallet/balance<br /><br />
 
 # 📗 Money 충전
 ## Request
@@ -41,8 +40,29 @@ Body
         {
             "id": 2,
             "count": 10,
-        }
-    ],
+        },
+        ...
+    ]
+}
+```
+## Response
+Body
+```
+{
+    "user": 1,
+    "orderId": 1,
+    "orderItemIds": [ 1, 2, 3, ... ]
 }
 ```
 <br /><br />
+
+# 📗 주문 결제(기본 상세 조회)
+## Request
+@Post<br/>
+/pay/{orderId}<br/><br/>
+Body
+```
+{
+    "user": 1
+}
+```
